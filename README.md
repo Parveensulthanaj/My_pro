@@ -74,8 +74,7 @@ The system can reduce defective products reaching customers, cut waste from fals
 ## Articles published / References
 
 **Project publications**
-- Conference paper: "Self-Learning Machine Learning System for Industrial Quality Inspection" (draft, not yet published).
-- Patent application: Form 2, Complete Specification, Saveetha Engineering College (application number and status to be added).
+"Self-Learning Machine Learning System for Industrial Quality Inspection", Indian Patent Application No. 202641096282 A, applicant Saveetha Engineering College. Filed 10/08/2026 and published 14/08/2026 (The Patent Office Journal No. 33/2026). Inventors: Mr. P. Sankar, Dr. J. Anish Kumar, Ms. Lakshanya N, Ms. Abisha Linu L, Ms. Parveen Sulthana J. Status: published application; the journal entry does not state a grant.
 
 **References**
 1. M. Prunella et al., "Deep Learning for Automatic Vision-Based Recognition of Industrial Surface Defects: A Survey," IEEE Access, vol. 11, pp. 43370–43423, 2023, doi: 10.1109/ACCESS.2023.3271748.
