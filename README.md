@@ -43,26 +43,17 @@ The system has eight blocks: (1) multi-modal data acquisition, (2) edge processi
 
 #### Output1 - Multi-modal inspection result
 
-Each row shows one product seen by all four sensors and the decision of the fusion model. The scratch is visible to the camera; the hotspot is visible only to the thermal sensor, which is why fusion is needed. (Synthetic demo data; decisions come from `fusion_demo.py`.)
 
 ![alt text](output1.png)
 ![alt text](output2.png)
 
 #### Output2 - Real-time dashboard and accuracy recovery
 
-Live counts, yield, recent decisions, and accuracy over time. The dip marks a new coating, and the recovery marks a validated model update. (Illustrative mock-up with sample values.)
+
 
 ![alt text](output3.png)
 
-#### Output3 - Real-world hardware model with result screen
 
-Prototype rig: conveyor, light-proof hood with camera and LED ring, reject flap, NG bin, Raspberry Pi 5 and ESP32 control box, and the result screen. (Illustrative render; replace it with a photo of the built hardware.)
-
-<img width="1870" height="1122" alt="hardware_prototype" src="https://github.com/user-attachments/assets/91ba373f-de0f-45c4-b9c0-de867b02b657" />
-
-
-Demo accuracy on synthetic data: fusion model 99.4%, camera only 39.2%.
-Note: hardware accuracy, false accept and reject rates, and latency will be added after testing on the real rig.
 
 ## Results and Impact
 
