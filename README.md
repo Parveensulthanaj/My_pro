@@ -45,15 +45,14 @@ The system has eight blocks: (1) multi-modal data acquisition, (2) edge processi
 
 Each row shows one product seen by all four sensors and the decision of the fusion model. The scratch is visible to the camera; the hotspot is visible only to the thermal sensor, which is why fusion is needed. (Synthetic demo data; decisions come from `fusion_demo.py`.)
 
-<img width="2000" height="896" alt="output1_multimodal_result" src="https://github.com/user-attachments/assets/206eebbe-6fa7-438e-9bfb-9438955dc130" />
-
+![alt text](output1.png)
+![alt text](output2.png)
 
 #### Output2 - Real-time dashboard and accuracy recovery
 
 Live counts, yield, recent decisions, and accuracy over time. The dip marks a new coating, and the recovery marks a validated model update. (Illustrative mock-up with sample values.)
 
-<img width="1920" height="1056" alt="output2_dashboard" src="https://github.com/user-attachments/assets/1a16511d-2979-4c19-8b12-c84615bc2718" />
-
+![alt text](output3.png)
 
 #### Output3 - Real-world hardware model with result screen
 
