@@ -1,8 +1,0 @@
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-env/
-dataset/
-models/*.keras
-.DS_Store
