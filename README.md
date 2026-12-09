@@ -192,7 +192,8 @@ Frontend: Vercel
 Backend: Render
 
 ### Live Application
-https://industrial-quality-inspection-d8v80wj99-parveensulthanaj.vercel.app/
+
+https://industrial-quality-inspection-bbp9gceam-parveensulthanaj.vercel.app/
 
 ## Future Enhancement
 1.Integration with industrial conveyor belt systems.
