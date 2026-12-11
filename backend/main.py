@@ -10,8 +10,8 @@ from fastapi import FastAPI, File, Form, HTTPException, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 
 BASE_DIR = Path(__file__).resolve().parent
-MODEL_PATH = BASE_DIR / "models" / "quality_model.keras"
-LABELS_PATH = BASE_DIR / "models" / "class_names.json"
+MODEL_PATH = BASE_DIR / "models" / "quality_model_new.keras"
+LABELS_PATH = BASE_DIR / "models" / "class_names_new.json"
 MAX_IMAGE_BYTES = 4 * 1024 * 1024
 
 app = FastAPI(
