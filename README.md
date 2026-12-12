@@ -1,4 +1,4 @@
-### Self-Learning Machine Learning System for Industrial Quality Inspection
+# Self-Learning Machine Learning System for Industrial Quality Inspection
 ## Title of the Project
 Self-Learning Machine Learning System for Industrial Quality Inspection
 
@@ -193,7 +193,7 @@ Backend: Render
 
 ### Live Application
 
-https://industrial-quality-inspection-bbp9gceam-parveensulthanaj.vercel.app/
+https://industrial-quality-inspection.vercel.app/
 
 ## Future Enhancement
 1.Integration with industrial conveyor belt systems.
@@ -243,10 +243,17 @@ https://industrial-quality-inspection-bbp9gceam-parveensulthanaj.vercel.app/
 [15] Render, "Render documentation." [Online]. Available: https://render.com/docs
 
 ## Author
-Parveen Sulthana J
+Parveen Sulthana J [B.E. Computer Science and Engineering]
 
-B.E. Computer Science and Engineering
+Abisha Linu L [B.E. Computer Science and Engineering]
+
+Lakshanya N [B.Tech Artifical Intelligence and Data Science]
+
 Saveetha Engineering College
 
 ## License
-This project is licensed under the MIT License. See the LICENSE file for details.
+This project is protected under a Proprietary License (All Rights Reserved).
+
+All rights are reserved by the authorized copyright owner(s). No copying, modification, redistribution, or commercial use is permitted without prior written permission.
+
+See the LICENSE file for details.
